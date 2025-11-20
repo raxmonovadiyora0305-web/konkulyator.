@@ -1,0 +1,106 @@
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.calculator {
+    background-color: #1e1e1e;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display-container {
+    padding: 30px 20px 20px;
+}
+
+.display {
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    text-align: right;
+    font-size: 48px;
+    font-weight: 300;
+    padding: 0 10px;
+    outline: none;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 12px;
+    padding: 20px;
+}
+
+.btn {
+    border: none;
+    border-radius: 50%;
+    height: 80px;
+    font-size: 24px;
+    font-weight: 400;
+    transition: all 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+.btn-dark {
+    background-color: #333333;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #a5a5a5;
+    color: black;
+}
+
+.btn-warning {
+    background-color: #ff9500;
+    color: white;
+}
+
+.zero-btn {
+    grid-column: span 2;
+    border-radius: 40px;
+    justify-content: flex-start;
+    padding-left: 30px;
+}
+
+.equals-btn {
+    background-color: #ff9500;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .calculator-container {
+        padding: 10px;
+    }
+    
+    .btn {
+        height: 70px;
+        font-size: 22px;
+    }
+    
+    .display {
+        height: 70px;
+        font-size: 42px;
+    }
+}
